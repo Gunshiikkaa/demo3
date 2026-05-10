@@ -8,21 +8,15 @@ const Hero = () => {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Fade in text
-      gsap.from('.hero-title', {
+      // Fade in and pop text
+      gsap.from('.hero-subtitle, .hero-title', {
         y: 100,
+        scale: 0.9,
         opacity: 0,
         duration: 2,
-        ease: 'power4.out',
+        stagger: 0.3,
+        ease: 'back.out(1.7)',
         delay: 0.5
-      });
-
-      gsap.from('.hero-subtitle', {
-        y: 50,
-        opacity: 0,
-        duration: 1.5,
-        ease: 'power3.out',
-        delay: 1.2
       });
 
       // Subtle zoom on background
