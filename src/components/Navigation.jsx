@@ -34,7 +34,7 @@ const Navigation = () => {
       background: scrolled ? 'rgba(10, 10, 10, 0.8)' : 'transparent',
       backdropFilter: scrolled ? 'blur(10px)' : 'none'
     }}>
-      <div className="cursive" style={{ fontSize: '1.5rem', color: 'var(--gold)' }}>K&D</div>
+      <div className="cursive" style={{ fontSize: '1.5rem', color: 'var(--gold)' }}>V&M</div>
       
       <div style={{ display: 'flex', gap: '2rem' }}>
         {navItems.map((item) => (

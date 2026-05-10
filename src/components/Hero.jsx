@@ -48,10 +48,10 @@ const Hero = () => {
           THE CELEBRATION OF
         </h2>
         <h1 className="hero-title cursive" style={{ fontSize: 'clamp(4rem, 10vw, 8rem)', marginBottom: '1.5rem' }}>
-          Kabir & Diksha
+          Vatsal & Muskan
         </h1>
         <div className="hero-subtitle serif" style={{ fontSize: '1rem', opacity: 0.8 }}>
-          IN THE ENCHANTED GARDENS OF UDAIPUR
+          FROM THE STREETS OF DELHI TO THE SHORES OF MUMBAI
         </div>
         <div className="hero-subtitle serif" style={{ fontSize: '0.9rem', marginTop: '0.5rem', letterSpacing: '0.2em' }}>
           SEPTEMBER 24 - 26, 2026

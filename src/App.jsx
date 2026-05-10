@@ -91,7 +91,7 @@ function App() {
         <section className="section" style={{ minHeight: '60vh', background: '#050505' }}>
           <div className="content">
             <h2 className="cursive" style={{ fontSize: '3rem', color: 'var(--gold)' }}>We look forward to celebrating with you.</h2>
-            <p className="serif" style={{ marginTop: '2rem', letterSpacing: '0.2em', opacity: 0.6 }}>#KABIRWEDSDIKSHA</p>
+            <p className="serif" style={{ marginTop: '2rem', letterSpacing: '0.2em', opacity: 0.6 }}>#VATSALWEDSMUSKAN</p>
             <div style={{ marginTop: '4rem', fontSize: '0.7rem', opacity: 0.4 }}>
               DESIGNED WITH LOVE FOR THE ROYAL COUPLE
             </div>
